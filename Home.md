@@ -5,7 +5,7 @@ After putting a project together, and learning issues related to setting up the 
 # Projects
 Description | Hardware | Microcontroller | Computer | Software
 -|-|-|-|-
-Single led flashing | single led | Arduino firmata | Linux PC with Node-Red | single led flow
+Single led flashing | [[Single LED\|Single LED]] | Arduino firmata | Linux PC with Node-Red | single led flow
 LDR (light dependent resistor) input | LDR analog | Arduino firmata | Linux PC with Node-Red | LDR flow
 
 # Components
