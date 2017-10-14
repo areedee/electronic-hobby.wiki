@@ -12,7 +12,7 @@ A very simple implementation of a LED on a breadboard
 > Note that the LED is a diode, and is intended to work in one direction with the anode at a higher voltage and the cathode at a lower voltage. Typically, the anode has a longer leg. If the LED doesn't work later, turning it around may fix the problem.
 # Special Details
 ## Choosing resistor size
-To understand which resistor to use, it is necessary to use Ohm's Law:
+To understand which resistor to use, it is necessary to understand some basic details of LEDs and use Ohm's Law:
 > V = I x R 
 
 ![Single LED schematic](https://github.com/areedee/electronic-hobby/blob/master/hardware/single_led_schem.png?raw=true)
