@@ -9,7 +9,7 @@ A very simple implementation of a LED on a breadboard
 # Installation
 1. Install components as shown in the diagram below.
 ![Single LED](https://github.com/areedee/electronic-hobby/blob/master/hardware/single_led_bb.png?raw=true)
-> Note that the LED is a diode, and is intended to work in one direction with the anode at a higher voltage and the cathode at a lower voltage. Typically, the anode has a longer leg. If the LED doesn't work later, turning it around may fix the problem.
+> Note that the LED is a diode, and is intended to work in one direction with the anode at a higher voltage and the cathode at a lower voltage. Typically, [the anode has a longer leg](https://learn.sparkfun.com/tutorials/polarity/diode-and-led-polarity). If the LED doesn't work later, turning it around may fix the problem.
 # Special Details
 ## Choosing resistor size
 To understand which resistor to use, it is necessary to understand some basic details of LEDs and use Ohm's Law:
