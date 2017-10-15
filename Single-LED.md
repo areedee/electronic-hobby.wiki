@@ -11,7 +11,7 @@ A very simple implementation of a LED on a breadboard
 ![Single LED](https://github.com/areedee/electronic-hobby/blob/master/hardware/single_led_bb.png?raw=true)
 > Note that the LED is a diode, and is intended to work in one direction with the anode at a higher voltage and the cathode at a lower voltage. Typically, [the anode has a longer leg](https://learn.sparkfun.com/tutorials/polarity/diode-and-led-polarity). If the LED doesn't work later, turning it around may fix the problem.
 # Special Details
-## Choosing resistor size
+## Choosing Resistor Size
 To understand which resistor to use, it is necessary to understand some basic details of LEDs and use Ohm's Law:
 > V = I x R 
 
@@ -28,7 +28,11 @@ The circuit for the LED includes both a LED and a resistor. Both components have
 
 Note that there are benefits to a circuit with lower current. A bright LED may not normally be needed. 
 
-Also, the GPIO driver for the Raspberry Pi has limited power output, and has an upper limit of total current on the pins of 50 mA, with a per pin maximum of 2 to 16 mA. If you have too many high current outputs, it may damage the driver.
+## Raspberry Pi Issues
+The Raspberry Pi GPIO (general purpose input/output) pins operate at 3.3 V, which can be closer to the forward voltage of the LEDs. In the example above, a 325 Ohm resistor will provide a 4 mA current.
+> R(res) = ((V(total) - V(led)) / I(res) = ( 3.3 - 2 ) / 0.004 = 325 Ohm
+
+The lower current is a good thing on the Raspberry Pi, as the GPIO driver for the Raspberry Pi has limited power capacity, and has an upper limit of total current on the pins of 50 mA, with a per pin maximum of 2 to 16 mA. If you have too many high current outputs, it may damage the driver.
 # References
 * [https://learn.adafruit.com/lets-put-leds-in-things/from-scratch](https://learn.adafruit.com/lets-put-leds-in-things/from-scratch)
 * [https://learn.sparkfun.com/tutorials/polarity/diode-and-led-polarity](https://learn.sparkfun.com/tutorials/polarity/diode-and-led-polarity)
