@@ -5,8 +5,10 @@ A very simple implementation of a LED on a breadboard
 * 330/390 ohm resistor for Arduino, 680 ohm resistor for Raspberry Pi
 * [jumper wires](https://www.adafruit.com/product/1956) for Arduino - for Raspberry Pi add a [Cobbler](https://www.adafruit.com/product/2029)
 # Installation
-1. Install components as shown in the diagram below.
+1. Install components as shown in the diagram below (Arduino).
 ![Single LED](https://github.com/areedee/electronic-hobby/blob/master/hardware/single_led_bb.png?raw=true)
+1. Install components as shown in the diagram below (Raspberry Pi).
+![Single LED](https://github.com/areedee/electronic-hobby/blob/master/hardware/single_led_pi_bb.png?raw=true)
 > Note that the LED is a diode, and is intended to work in one direction with the anode at a higher voltage and the cathode at a lower voltage. Typically, [the anode has a longer leg](https://learn.sparkfun.com/tutorials/polarity/diode-and-led-polarity). If the LED doesn't work later, turning it around may fix the problem.
 # Special Details
 ## Choosing Resistor Size
