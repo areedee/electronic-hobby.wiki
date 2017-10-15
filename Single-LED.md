@@ -27,8 +27,8 @@ The circuit for the LED includes both a LED and a resistor. Both components have
 Note that there are benefits to a circuit with lower current. A bright LED may not normally be needed. 
 
 ## Raspberry Pi Issues
-The Raspberry Pi GPIO (general purpose input/output) pins operate at 3.3 V, which can be closer to the forward voltage of the LEDs. In the example above, a 325 Ohm resistor will provide a 3 mA current.
-> R(res) = ((V(total) - V(led)) / I(res) = ( 3.3 - 2 ) / 0.003 = 430 Ohm
+The Raspberry Pi GPIO (general purpose input/output) pins operate at 3.3 V, which can be closer to the forward voltage of the LEDs. In the example above, a 680 Ohm resistor will provide a 2 mA current.
+> R(res) = ((V(total) - V(led)) / I(res) = ( 3.3 - 2 ) / 0.002 = 650 Ohm
 
 The lower current is a good thing on the Raspberry Pi, as the GPIO driver for the Raspberry Pi has limited power capacity, and has an upper limit of total current on the pins of 50 mA, with a per pin maximum of 2 to 16 mA. If you have too many high current outputs, it may damage the driver. The 3 mA current in my test with a 390 ohm resistor was pulling the output pin down to 3.1 V.
 # References
