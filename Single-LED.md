@@ -26,9 +26,12 @@ The circuit for the LED includes both a LED and a resistor. Both components have
 
 > R(res) = ((V(total) - V(led)) / I(res) = ( 5 - 2 ) / 0.010 = 300 Ohm
 
-Note that there are benefits to using larger resistors with lower current. A bright light may not normally be needed. Also, the GPIO driver for the Raspberry Pi has limited power output, and has an upper limit of total current on the pins. If you have too many high current outputs, it may damage the driver.
+Note that there are benefits to a circuit with lower current. A bright LED may not normally be needed. 
+
+Also, the GPIO driver for the Raspberry Pi has limited power output, and has an upper limit of total current on the pins of 50 mA, with a per pin maximum of 2 to 16 mA. If you have too many high current outputs, it may damage the driver.
 # References
 * [https://learn.adafruit.com/lets-put-leds-in-things/from-scratch](https://learn.adafruit.com/lets-put-leds-in-things/from-scratch)
 * [https://learn.sparkfun.com/tutorials/polarity/diode-and-led-polarity](https://learn.sparkfun.com/tutorials/polarity/diode-and-led-polarity)
 * [https://en.wikipedia.org/wiki/LED_circuit](https://en.wikipedia.org/wiki/LED_circuit)
 * [http://www.electronicshub.org/light-emitting-diode-basics/](http://www.electronicshub.org/light-emitting-diode-basics/)
+* [https://www.raspberrypi.org/forums/viewtopic.php?f=44&t=12498](https://www.raspberrypi.org/forums/viewtopic.php?f=44&t=12498)
